@@ -10,6 +10,7 @@ on:
         default: all
         options:
           - all
+          - cmcc_xr30
           - cmcc_rax3000m
           - cmcc_rax3000me
           - qihoo_360t7
